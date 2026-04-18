@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aurora-tourist-spot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+  <style>
+  *{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior:smooth;
+}
+#header{
+  position:fixed;
+  z-index: 1000;
+}
+.container{
+  width:100%;
+}
+body{
+  font-family: 'poppins',sans-serif;
+  line-height: 1.5;
+  background-color:#fff;
+  overflow-x: hidden;
+}
+.logo{
+  color:#fff;
+  background:green;
+    border:3px solid #1a1a1a;
+    border-radius:8px;
+
+  
+}
+a{
+  text-decoration: none;
+  color:#333;
+}
+ul{
+  list-style:none;
+}
+.navbar{
+  background:dimgray;
+  padding:5px;
+  width:100%;
+}
+.navbar .container{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+}
+.navbar .main-menu ul{
+  display:flex ;
+  margin:inline-block;
+}
+.navbar ul li a{
+  padding:8px 4px;
+  display:block;
+  font-weight:600;
+  transition:0.5;
+  cursor:pointer;
+  color:#fff;
+
+}
+.navbar ul li a:hover{
+  color:blue;
+}
+.navbar ul li:last-child a{
+  margin-left: 10px auto;
+}
+.hero{
+  margin-bottom: 50px;
+}
+.hero .text-xxl .text{
+  width:70%;
+}
+.hero .content{
+  width:100%;
+}
+
+.container{
+  margin: 0 auto;
+  padding: 15px 15px;
+}
+.btn{
+  display:inline-block;
+  padding:8px 10px;
+  border-radius: 10px;
+  background:gray;
+  border:none;
+  text-decoration:none;
+  color:white;
+  cursor:pointer;
+  transition:0.5s;
+  
+}
+.btn:hover{
+  opacity:0;
+  color:#fff;
+}
+.text-xxl{
+  margin-top: 40px;
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.text{
+  font-size: 30px;
+  font-weight: 200;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.btn-1{
+  display:inline-block;
+  margin-top:20px;
+  background:blue;
+  padding:10px;
+  border-radius:10px;
+  color:white;
+  font-weight: 600;
+  cursor:pointer;
+  transition:0.5s;
+}
+.btn-1:hover{
+  color:red;
+}
+.btn-2{
+  background: dimgray;
+  padding:10px;
+  color:#fff;
+  margin-left: 1rem;
+  border-radius:10px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  cursor:pointer;
+  transition:0.5s;
+}
+.btn-2:hover{
+  color:orange;
+}
+.btn-3{
+  background:orange;
+  padding:10px;
+  color:#fff;
+  margin-left: 1rem;
+  border-radius:10px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  cursor:pointer;
+  transition:0.5s;
+}
+.btn-3:hover{
+  color:green;
+}
+.features{
+  padding:6rem 0;
+  background:#fff;
+  position:relative;
+  display:flex;
+}
+.features::before{
+  content:'';
+  position: absolute;
+  top:0;
+  left:0;
+  height:1px;
+  background:#E63946;
+}
+.section-header{
+  text-align: center;
+  margin-bottom: 4rem;
+  
+}
+.section-header h2{
+  margin-bottom:1rem;
+  font-size:600;
+}
+.section-header p{
+  max-width: 600px;
+  margin:0 auto;
+}
+.features-grid{
+  display:inline-block;
+  grid-template-columns: repeat (auto-fit,minmax(300px,1fr));
+  gap:5rem;
+  margin-top: 2rem;
+}
+.feature-card{
+  background:white;
+  padding: 2.5rem;
+  border:2px solid #000;
+  position:relative;
+  overflow: hidden;
+  clip-path: polygon(0 0,calc(100%-20px)0, 100% 20px,100% 100%,20px 100%,0 calc(100% - 20px));
+}
+.feature-card h3{
+  margin-bottom:1rem;
+  position:relative;
+}
+.feature-card h3::after{
+  content:'';
+  position: absolute;
+  bottom:5px;
+  left:0;
+  width:30px;
+  height:2px;
+  background: orange;
+  transition: width 0.3 ease;
+}
+.feature-card:hover h3::after{
+  width:60px;
+}
+span{
+  font-family: fantasy;
+  font-style: italic;
+  color: orange ;
+}
+
+.Gallery{
+    display:inline-block;
+    border:2px solid greenyellow;
+    margin:20px;
+    width:270px;
+
+}
+.Gallery .description{
+    padding:20px auto;
+    text-align:center;
+}
+.Gallery .img{
+    width:100%;
+    height:auto;
+}
+img{
+  width:270px;
+}
+iframe{
+  background: darkgreen;
+}
+footer{
+  text-align: center;
+  font-weight:bold;
+}
+</style>
+  <nav class="navbar">
+
+  <div class="container">
+
+    <h1 class="logo">Aurora</h1>
+    
+    
+
+    <div class="main-menu">
+      <ul>
+        <li>
+          <a href="#"><i class="fas fa-house"></i>Home</a>
+        </li>
+        <li>
+          <a href="#images"><i class="fas fa-camera"></i>Images</a>
+        </li>
+        <li>
+          <a href="#maps"><i class="fas fa-location"></i>maps</a>
+        </li>
+        
+      </ul>    
+  </div>
+  </div>
+</nav>
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="text-xxl">
+       <span> Hi welcome to </span><br>Aurora, Zamboanga Del Sur!
+      </h1>
+      <p class="text">
+        Aurora is a 2nd-class coastal municipality in Zamboanga del Sur, Philippines,serving as a key agricultural area and regional transport hub.
+      </p>
+      <div class="hero-button">
+        <a href="#Explore"class="btn-1">Explore </a>
+        
+        <a href="#maps"class="btn-2"><i class="fas fa-car"></i>Visit Now</a>
+             <a href="#maps"class="btn-3"><i class="fas fa-location"></i>Maps</a>
+
+     </div>
+      </div>
+    </div>
+    </section>
+   <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <h2>"Ali na Suroy ta sa Aurora Zamboanga Del Sur."</h2>
+                <h3>"6 most Visit Spots</h3>
+                </div>
+      
+            <section id="Explore">
+            <div class="features-grid">
+                <div class="feature-card">
+            
+              <h3>1. Jade Mountain View (San Jose)</h3>
+                    <p>Known for its scenic mountain views, this location is a popular spot for dining and relaxing with a panoramic backdrop.</p>
+            
+                </div>
+                <br>
+                
+                 <div class="feature-card">
+                    <h3>2. Doña Mar Ancestral Farm & Eco Park:</h3>
+                    <p>A popular agro-tourism destination offering a blend of nature, agriculture, and leisure.</p>
+                    </div>
+                    <br>
+              <div class="feature-card">
+                    <h3>3. C-view Panoramic Eco Park & Resort (Bag-ong Oslob)</h3>
+                    <p>A mountain resort featuring an infinity pool and stunning views, ideal for family outings and events.</p>
+                    </div>
+                    <br>
+                            <div class="feature-card">
+                      <h3>4. Tumoy sa Wonderland:</h3>
+                      <p>A well-known local recreational area often visited for its relaxing atmosphere.</p>
+                    </div>
+                    <br>
+                                  <div class="feature-card">
+                          <h3>5. Tafs Wonderland: </h3>
+                          <p>A frequently visited recreational attraction recognized for its unique, charming scenery.</p>
+                          </div>
+                          
+                          <br>
+                                        <div class="feature-card">
+                      <h3>6. La Velleza Aurora Resort: </h3>
+                      <p>A prominent destination for leisure, offering a place to relax and enjoy the scenery in Aurora.</p>
+                    </div>
+      <section id="maps">
+        <div class="features-grid">
+          <h2><i class="fas fa-location"></i>MAPS:</h2>
+          <br>
+
+       <iframe src="https://www.google.com/maps?q=Jade+Mountain+View+San+Jose+Aurora+Zamboanga+del+Sur&output=embed" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+       <br>
+
+       <iframe 
+  src="https://www.google.com/maps?q=Dona+Mar+Ancestral+Farm+and+Eco+Park+Aurora+Zamboanga+del+Sur&output=embed" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+<br>
+
+   <iframe 
+  src="https://www.google.com/maps?q=C-view+Panoramic+Eco+Park+and+Resort+Bag-ong+Oslob+Aurora+Zamboanga+del+Sur&output=embed" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+<br>
+
+<iframe 
+  src="https://www.google.com/maps?q=Dona+Mar+Ancestral+Farm+and+Eco+Park+Aurora+Zamboanga+del+Sur&output=embed" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+<br>
+
+<iframe 
+  src="https://www.google.com/maps?q=Tafs+Wonderland+Aurora+Zamboanga+del+Sur&output=embed" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+<br>
+
+<iframe 
+  src="https://www.google.com/maps?q=La+Velleza+Aurora+Resort+Zamboanga+del+Sur&output=embed" 
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+   
+    <section id="images">
+      <h2><i class="fas fa-camera"></i>IMAGES</h2>
+        <div class="Gallery">
+  <a target="_blank" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaf6S-N2ccjED8lkaBthY1YtpEm1q4sBLti-TMhJ2bNw&s=10">
+  </a>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaf6S-N2ccjED8lkaBthY1YtpEm1q4sBLti-TMhJ2bNw&s=10" alt="">
+  <div class="description">📍INSTAGRAMABLE ANG VIEW</div>
+  
+</div>
+
+<div class="Gallery">
+  <a target="_blank" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DCp6KbkfVtZX6caPN355pDKYadKmwQ-VOaJ7epGpig&s=10">
+  </a>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DCp6KbkfVtZX6caPN355pDKYadKmwQ-VOaJ7epGpig&s=10" alt="">
+  <div class="description">📍KUBO KUBO</div>
+  
+</div>  
+
+<div class="Gallery">
+  <a target="_blank" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIn0C34d9Jwt9vFjvnQdbmx4mzCrkm26F5t0DQ94ggVw&s=10">
+  </a>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIn0C34d9Jwt9vFjvnQdbmx4mzCrkm26F5t0DQ94ggVw&s=10" alt="">
+  <div class="description">📍FEEL THE CALMNESS OF NATURE</div>
+  <footer>C All rights Reserve 2026 </footer>
+  <p>This images are not mine so credits to the rightful owners, have a good day!.</p>
+  </div>
+</div>
+</div>
+</div>
+</section>
+  
+<a href="#" class="btn-1">back to top</a>
+</body>
+</html>
